@@ -1,0 +1,125 @@
+# Healthcare Patient Admission Analytics Dashboard
+
+## 1. Project Overview
+
+This project focuses on cleaning, transforming, modelling and analysing healthcare patient admission data using Power BI.
+
+The objective is to transform raw hospital admission records into a structured data model and develop an interactive dashboard to understand patient demographics, admission patterns, clinical information and treatment costs.
+
+## 2. Objectives
+
+- Categorize patients based on age groups.
+- Standardize inconsistent admission types.
+- Clean and transform raw healthcare data using Power Query.
+- Identify and remove duplicate records.
+- Handle missing and inconsistent values.
+- Develop a Star Schema data model.
+- Create interactive healthcare analytics dashboards.
+
+
+### Patients_Raw
+
+| Column | Description |
+|---|---|
+| PatientID | Unique patient identifier |
+| PatientName | Patient name |
+| Age | Patient age |
+| Gender | Patient gender |
+| City | Patient location |
+| BloodGroup | Patient blood group |
+
+### Admissions_Raw
+
+| Column | Description |
+|---|---|
+| AdmissionID | Unique admission identifier |
+| PatientID | Patient identifier |
+| AdmissionDate | Date of hospital admission |
+| DischargeDate | Date of discharge |
+| AdmissionType | Type of hospital admission |
+| Diagnosis | Medical diagnosis |
+| LengthOfStayDays | Number of hospital stay days |
+| TreatmentCost | Treatment expenditure |
+| AttendingDepartment | Hospital department |
+
+
+
+## 5. Data Cleaning and Transformation
+
+
+1. Remove duplicate patient and admission records.
+2. Handle missing and null values.
+3. Correct column data types.
+4. Remove unnecessary spaces from text columns.
+5. Standardize text casing.
+6. Categorize patient ages.
+
+### Patient Age Categories
+
+| Age Range | Category |
+|---|---|
+| 0–17 | Pediatric |
+| 18–35 | Young Adult |
+| 36–50 | Middle Adult |
+| 51–65 | Older Adult |
+| Above 65 | Senior |
+
+### Admission Type Standardization
+
+Standardize admission types into:
+
+- Emergency
+- Elective
+- Urgent
+
+
+
+ 6. Data Modelling
+
+Create a Star Schema with the following tables:
+
+- DimPatient
+- DimAdmissionType
+- DimDate
+- FactAdmission
+
+ 7. Dashboard Development
+
+ Page 1: Patient Overview
+
+- Total Patients
+- Total Admissions
+- Age Group Distribution
+- Gender Distribution
+- Patient Demographics
+
+Page 2: Admission Analysis
+
+- Admission Type Distribution
+- Monthly Admission Trends
+- Department-wise Admissions
+- Admission Date Analysis
+
+ Page 3: Clinical and Cost Analysis
+
+- Diagnosis-wise Admissions
+- Average Length of Hospital Stay
+- Department-wise Treatment Cost
+- Total Treatment Cost
+
+8. Interactive Filters (Slicers)
+
+Include the following slicers:
+
+- Patient Age Group
+- Gender
+- Admission Type
+- Admission Date
+- Attending Department
+
+ 9. Expected Outcome
+
+A cleaned and structured healthcare data model with an interactive Power BI dashboard that provides insights into patient demographics, hospital admission patterns, clinical trends and treatment costs.
+
+
+
